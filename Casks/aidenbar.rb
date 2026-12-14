@@ -1,6 +1,6 @@
 cask "aidenbar" do
-  version "0.1.0"
-  sha256 "a4e6615951322fdaa15665251093d5c5c5135a40c2bac49b1635725c6163a973"
+  version "0.1.1"
+  sha256 "4db2db9e5bfb522935a8f238540e304c7aeb39bfc155b11a765614af7e3beb63"
 
   url "https://github.com/PPACI/aiden-bar/releases/download/v#{version}/AidenBar-#{version}-universal.zip"
   name "AidenBar"
